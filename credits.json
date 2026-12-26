@@ -1,0 +1,77 @@
+{
+ "pc_hero": {
+  "page": "https://commons.wikimedia.org/wiki/File:Park_City_overview.jpg",
+  "lic": "CC BY-SA 4.0",
+  "by": "PeteysHead"
+ },
+ "pc_main": {
+  "page": "https://commons.wikimedia.org/wiki/File:Main_Street,_Park_City_(6936262288).jpg",
+  "lic": "CC BY-SA 2.0",
+  "by": "InSapphoWeTrust from Los Angeles, California, USA"
+ },
+ "pc_lift": {
+  "page": "https://commons.wikimedia.org/wiki/File:Park_City_Downtown_3.jpg",
+  "lic": "CC BY-SA 4.0",
+  "by": "Leijurv"
+ },
+ "pc_ride": {
+  "page": "https://commons.wikimedia.org/wiki/File:Park_City_Ski_Resort_(6856251934).jpg",
+  "lic": "CC BY-SA 2.0",
+  "by": "InSapphoWeTrust from Los Angeles, California, USA"
+ },
+ "pc_uop": {
+  "page": "https://commons.wikimedia.org/wiki/File:Utah_Olympic_Park_museum.jpg",
+  "lic": "CC BY-SA 2.0",
+  "by": "Doug Kerr from Albany, New York, United States"
+ },
+ "slc": {
+  "page": "https://commons.wikimedia.org/wiki/File:SLC_Skyline_2024.jpg",
+  "lic": "CC BY 4.0",
+  "by": "Invictus323"
+ },
+ "jh_hero": {
+  "page": "https://www.flickr.com/photos/35557234@N07/33873593511",
+  "lic": "CC BY 2.0",
+  "by": "Zach Dischner"
+ },
+ "jh_arch": {
+  "page": "https://www.flickr.com/photos/27822878@N04/4425782468",
+  "lic": "CC BY 2.0",
+  "by": "Show Us Your Togwotee"
+ },
+ "jh_king": {
+  "page": "https://commons.wikimedia.org/wiki/File:Snow-king-from-elk-refuge-march-2024.jpg",
+  "lic": "CC BY-SA 4.0",
+  "by": "Ams100272"
+ },
+ "jh_sleigh": {
+  "page": "https://commons.wikimedia.org/wiki/File:A_Unique_Wildlife_Viewing_Experience_(7171377368).jpg",
+  "lic": "Public domain",
+  "by": "USFWS Mountain Prairie"
+ },
+ "pc_midway": {
+  "page": "https://commons.wikimedia.org/wiki/File:Midway_Town_Hall.jpg",
+  "lic": "CC BY-SA 3.0",
+  "by": "Wayne Newland"
+ },
+ "jh_tram": {
+  "page": "https://www.flickr.com/photos/55449327@N00/222006820",
+  "lic": "CC BY 2.0",
+  "by": "sebrenner"
+ },
+ "jh_ski": {
+  "page": "https://www.flickr.com/photos/35557234@N07/13229908703",
+  "lic": "CC BY 2.0",
+  "by": "Zach Dischner"
+ },
+ "jh_bar": {
+  "page": "https://www.flickr.com/photos/75683070@N00/1235648564",
+  "lic": "CC BY-SA 2.0",
+  "by": "Ken Lund"
+ },
+ "dogs": {
+  "page": "https://commons.wikimedia.org/wiki/File:Dog_sled_quebec_2010.JPG",
+  "lic": "CC BY-SA 4.0",
+  "by": "chensiyuan"
+ }
+}
